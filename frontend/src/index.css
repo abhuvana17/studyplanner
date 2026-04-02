@@ -1,0 +1,74 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GLOBAL BODY STYLE */
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #ffffff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* SCROLLBAR (OPTIONAL - MODERN LOOK) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e4e7ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7ccd3;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bec6d3;
+}
+
+/* BUTTON GLOW EFFECT (OPTIONAL PREMIUM UI) */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+/* GLASS EFFECT CARD (used in login/register/dashboard) */
+.glass {
+  background: rgba(231, 224, 224, 0.905);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(242, 238, 238, 0.887);
+  box-shadow: 0 8px 32px rgba(237, 232, 232, 0.893);
+}
+
+/* INPUT FIELD STYLE OVERRIDE */
+input {
+  color: white !important;
+}
+
+/* PLACEHOLDER COLOR */
+input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* TEXT SELECTION COLOR */
+::selection {
+  background: #38bdf8;
+  color: black;
+}
